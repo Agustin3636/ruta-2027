@@ -26,6 +26,7 @@ Los comandos que voy aprendiendo en la Ruta Dev + IA, con qué hacen. Se escribe
 | `node -v` | Muestra qué versión de Node tenés instalada. | S01 |
 | `npm -v` | Muestra qué versión de npm tenés instalada. | S01 |
 | `node s01/hola.js` | Ejecuta un archivo de JavaScript con Node. | S01 |
+| `node --watch s01/variables.js` | Ejecuta el archivo y lo vuelve a ejecutar solo cada vez que guardás. Se corta con `Ctrl + C`. | S01 |
 | `npm init -y` | Crea el `package.json`, la ficha del proyecto. La `-y` acepta todo por defecto. | S01 |
 | `npm init @eslint/config@latest` | Asistente que instala y configura ESLint en el proyecto. | S01 |
 | `npm install` | Instala las herramientas que lista `package.json` y las guarda en `node_modules`. | S01 |
@@ -53,3 +54,4 @@ Los comandos que voy aprendiendo en la Ruta Dev + IA, con qué hacen. Se escribe
 | `Ctrl + ñ` | Abre o cierra la terminal. |
 | `Ctrl + ,` | Abre la configuración. |
 | `Ctrl + Shift + P` | Abre la paleta de comandos para buscar cualquier acción. |
+| `Ctrl + }` | Comenta o descomenta las líneas seleccionadas (en teclados en inglés es `Ctrl + /`). |
